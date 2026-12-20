@@ -11,13 +11,15 @@ To write a Python program that defines a function which accepts two values and r
 5. Call the `result` function with the user-provided values.
 
 ## 🧾 Program
-```py
-def result(a,b):
-    return a%b
-print("Reminder is",result(int(input("Enter numerator:")),int(input("Enter Denominator:"))))
-```
+def result(a, b):
+    print(a % b)
+num1 = int(input("Enter the first number: "))
+num2 = int(input("Enter the second number: "))
+result(num1, num2)
 ## Output
-<img width="866" height="168" alt="image" src="https://github.com/user-attachments/assets/d6adbfa7-595a-437b-88c9-6be30e8f25a9" />
-
+text
+Enter the first number: 17
+Enter the second number: 5
+2
 ## Result
-Successfully wrote a Python program that defines a function which accepts two values and returns their **modulo** using the `%` operator.
+The Python program defining and calling the result function to compute modulo was executed and verified successfully.
